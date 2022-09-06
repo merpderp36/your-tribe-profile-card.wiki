@@ -71,7 +71,9 @@ Toen ik de _p_ veranderde in een _div_ moest ik natuurlijk een deel van de styli
 
 
 **Geen idee of ik dit ook maar enigzins goed heb gedaan dus heb hier ook nog een versimpelde samenvatting:**
+
 **- gebruikte _:hover_ om door middel van _font-family_, _color_ en _background: "-webkit-linear-gradient(white, pink);", "-webkit-background-clip: text;"en  "-webkit-text-fill-color: transparent;_" het lettertype en de kleur van mijn naam te veranderen als je er met je muis overheen gaat.**
+
 **- gebruikte _:active_ om door middel van het veranderen van de _display_ een foto van mijn vogel te laten verschijnen als je op zijn naam klikt.**
 
-**(dat is 2 selectors en twee properties, right?)**
+**(dat is 2 selectors en twee properties, right? En ik heb de foto's van mn schetsen toegevoegd?)**
