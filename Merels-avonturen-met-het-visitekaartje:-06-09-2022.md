@@ -76,4 +76,6 @@ Toen ik de _p_ veranderde in een _div_ moest ik natuurlijk een deel van de styli
 
 **- gebruikte _:active_ om door middel van het veranderen van de _display_ een foto van mijn vogel te laten verschijnen als je op zijn naam klikt.**
 
+**- gebruikte _padding_ om de tekst die zich probeerde onder mijn foto te verstoppen weer op zijn goeie plek te krijgen**
+
 **(dat is 2 selectors en twee properties, right? En ik heb de foto's van mn schetsen toegevoegd?)**
