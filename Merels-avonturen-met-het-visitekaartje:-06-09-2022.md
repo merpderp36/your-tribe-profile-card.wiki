@@ -16,7 +16,7 @@ En nu naar de daadwerkelijk nuttige informatie: Ik kwam hier op het idee om mijn
 
 Hier hebben we de eerste pagina die ik vandaag heb gedaan! Ik heb inderdaad succesvol een leuk lettertype gevonden en als je over mijn naam heen hovert krijgt ie inderdaad een ander lettertype en een andere kleur dankzij een _:hover_!
 Lettertype gaat via _font-family_, en de kleur... Welp, bij de gehoverde is het een simpele _color_, maar bij degene die je normaal ziet gebruikte ik (na het opgezocht te hebben)    
-  _background: -webkit-linear-gradient(white, pink);
+  _background: -webkit-linear-gradient(white, #f556f5);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;_
 Het leek me leuk om een gradient te hebben en het werkt, dus ik ben gelukkig! Ik besloot om het niet te doen bij de gehoverde (waarbij ik het niet kon laten als _font-family_ Comic Sans te gebruiken) te doen omdat ik vond dat het lettertype de gradient niet verdiende.
@@ -72,7 +72,7 @@ Toen ik de _p_ veranderde in een _div_ moest ik natuurlijk een deel van de styli
 
 **Geen idee of ik dit ook maar enigzins goed heb gedaan dus heb hier ook nog een versimpelde samenvatting:**
 
-**- gebruikte _:hover_ om door middel van _font-family_, _color_ en _background: "-webkit-linear-gradient(white, pink);", "-webkit-background-clip: text;"en  "-webkit-text-fill-color: transparent;_" het lettertype en de kleur van mijn naam te veranderen als je er met je muis overheen gaat.**
+**- gebruikte _:hover_ om door middel van _font-family_, _color_ en _background: "-webkit-linear-gradient(white, #f556f5);", "-webkit-background-clip: text;"en  "-webkit-text-fill-color: transparent;_" het lettertype en de kleur van mijn naam te veranderen als je er met je muis overheen gaat.**
 
 **- gebruikte _:active_ om door middel van het veranderen van de _display_ een foto van mijn vogel te laten verschijnen als je op zijn naam klikt.**
 
