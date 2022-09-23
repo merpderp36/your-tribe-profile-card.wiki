@@ -15,10 +15,13 @@ En nu naar de daadwerkelijk nuttige informatie: Ik kwam hier op het idee om mijn
 ![](https://raw.githubusercontent.com/merpderp36/your-tribe-profile-card/main/assets/onpraktisch3.jpg)
 
 Hier hebben we de eerste pagina die ik vandaag heb gedaan! Ik heb inderdaad succesvol een leuk lettertype gevonden en als je over mijn naam heen hovert krijgt ie inderdaad een ander lettertype en een andere kleur dankzij een _:hover_!
-Lettertype gaat via _font-family_, en de kleur... Welp, bij de gehoverde is het een simpele _color_, maar bij degene die je normaal ziet gebruikte ik (na het opgezocht te hebben)    
-  _background: -webkit-linear-gradient(white, #f556f5);
+Lettertype gaat via _font-family_, en de kleur... Welp, bij de gehoverde is het een simpele _color_, maar bij degene die je normaal ziet gebruikte ik (na het opgezocht te hebben)
+
+```css    
+  background: -webkit-linear-gradient(white, #f556f5);
   -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;_
+  -webkit-text-fill-color: transparent;
+```
 Het leek me leuk om een gradient te hebben en het werkt, dus ik ben gelukkig! Ik besloot om het niet te doen bij de gehoverde (waarbij ik het niet kon laten als _font-family_ Comic Sans te gebruiken) te doen omdat ik vond dat het lettertype de gradient niet verdiende.
 Ik was erg enthousiast over de gradient hier, dus dacht erover om dat ook bij de achtergrond te doen (wat ik ook heb gedaan). Er was een fase waar ik achterhaalde hoe je foto's als achtergrond te zetten en omdat ik _hover_ om een of andere reden heel leuk vind maakte ik het door middel van een simpele _background-image: url("..assets/GoodBirbMolly.jpg")_ en had zo een tijdje een prachtige blauwe achtergrond tot je met je muis de html inkwam en dus over de html heen hoverde en BOEM VOGELS! Ik realiseerde me gelukkig na enige tijd dat we niet meet rond 2008 leven en honderde herhalende foto's als je achtergrond op hyves pagina zetten niet meer de esthetische norm is. Nu is het dus een mooie overgang van geel naar blauw!
 
